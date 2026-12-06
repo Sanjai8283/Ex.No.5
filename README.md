@@ -6,7 +6,7 @@
 
 To compare different prompting techniques and evaluate their effectiveness in solving a real-world engineering problem taken from a 3rd-year/final-year project, by judging the AI responses on **relevance, accuracy, completeness, clarity, feasibility and usefulness**.
 
-**AI Tool Used:** ChatGPT (any version; record the version you used: ____________)
+**AI Tool Used:** ChatGPT
 
 ---
 
